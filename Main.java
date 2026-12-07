@@ -1,59 +1,41 @@
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        int x= 0, y = 0, choice = 0;
 
-        while (choice != 5) {
-            System.out.println("\n1 - Enter two numbers");
-            System.out.println("2 - print all numbers");
-            System.out.println("3 - find average");
-            System.out.println("4 - find prime numbers");
-            System.out.println("5 - exit");
+        // Creates three students
+        Student student1 = new Student(
+            "James Smith",
+            new DateOfBirth(5, 12, 2002),
+            "james@example.com",
+            "512-555-0101",
+            "Freshman",
+            new String[]{"Math", "Java"}
+        );
 
-            choice = input.nextInt();
+        Student student2 = new Student(
+            "Sarah Johnson",
+            new DateOfBirth(8, 20, 2001),
+            "sarah@example.com",
+            "512-555-0102",
+            "Sophomore",
+            new String[]{"Java", "English", "Networking"}
+        );
 
-            if (choice == 1) {
-                System.out.print("Enter x: ");
-                x = input.nextInt();
-                System.out.print("Enter y: ");
-                y = input.nextInt();
-            }
+        Student student3 = new Student(
+            "Michael Brown",
+            new DateOfBirth(3, 15, 2000),
+            "michael@example.com",
+            "512-555-0103",
+            "Junior",
+            new String[]{"Python", "Database", "Math", "Java"}
+        );
 
-            else if (choice >= 2 && choice <= 4 && x > y)  {
-                System.out.println("Enter numbers with x <= y first.");
-            }
-            else if (choice == 2) {
-                for (int i = x; i <= y; i++) 
-                    System.out.print(i + " ");
-                System.out.println();
-            }
-            else if (choice == 3) {
-                double average = (x +(double)y) / 2;
-                System.out.println("Average: " + average);
-            }
-            else if (choice == 4) {
-                for (int i = x; i <= y; i++) {
-                    int count = 0;
-                    for (int j =1; j <= i; j++)
-                        if (i % j == 0) count++;
+        // Displays student information
+        student1.printMe();
+        student2.printMe();
+        student3.printMe();
 
-                    if (count == 2) System.out.print(i + " ");
-                }
-                System.out.println();
-            }
-            else if (choice == 5) {
-                System.out.println("Goodbye!");
-            }
-            else {
-                System.out.println("Invalid choice.");
-            }
-        }
-        input.close();
+        // Displays total students
+        System.out.println("Total Students: " 
+                           + Student.getStudentCount());
     }
 }
-    
-
-
-
