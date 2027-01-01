@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" rtKey="57758642.FPjNaZ4ANPtPG1mW3UdMdoXQE27PWtfQ">
+  <diagram name="Page-1" id="gkftPjEMeKp3akIm4_12">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="App-1dxSK96Sq4ipTzd3-3" edge="1" parent="1" source="App-1dxSK96Sq4ipTzd3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="App-1dxSK96Sq4ipTzd3-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;CarRentalSystem&lt;/font&gt;&lt;/b&gt;&lt;div&gt;+main(args: String[]): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-5" edge="1" parent="1" source="App-1dxSK96Sq4ipTzd3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="App-1dxSK96Sq4ipTzd3-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;RentalGUI&lt;/font&gt;&lt;/b&gt;&lt;div&gt;- cars: Car[]&lt;/div&gt;&lt;div&gt;+RentalGUI()&lt;/div&gt;&lt;div&gt;-reserveCar(): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="240" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.701;entryY=-0.05;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" x="-0.6855" as="geometry">
+            <Array as="points">
+              <mxPoint x="348.8" y="483" />
+              <mxPoint x="239.8" y="483" />
+            </Array>
+            <mxPoint x="348.8" y="438" as="sourcePoint" />
+            <mxPoint x="240.03000000000003" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Rental&lt;/font&gt;&lt;/b&gt;&lt;div&gt;-Car: Car&lt;/div&gt;&lt;div&gt;-customer: Customer&lt;/div&gt;&lt;div&gt;-days: int&lt;/div&gt;&lt;div&gt;+calculateCost(): double&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="320" x="190" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-16" edge="1" parent="1" source="App-1dxSK96Sq4ipTzd3-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="195" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Car&lt;/b&gt;&lt;/font&gt;&lt;div&gt;-Carld:int&lt;/div&gt;&lt;div&gt;-name:String&lt;/div&gt;&lt;div&gt;-dailyRate: double&lt;/div&gt;&lt;div&gt;-available: boolean&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="230" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Customer&lt;/b&gt;&lt;/font&gt;&lt;div&gt;-name: String&lt;/div&gt;&lt;div&gt;-phone: String&lt;/div&gt;&lt;div&gt;-email: String&lt;/div&gt;&lt;div&gt;+getName(): String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="245" x="425" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-10" edge="1" parent="1" source="App-1dxSK96Sq4ipTzd3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.401;entryY=-0.012;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="App-1dxSK96Sq4ipTzd3-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="485" />
+              <mxPoint x="523" y="485" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;interface&lt;/font&gt;&lt;/b&gt;&amp;gt;&amp;gt; &lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Rentable&lt;/font&gt;&lt;/b&gt;&lt;div&gt;+calculateCost(days:int):double&lt;/div&gt;&lt;div&gt;+isAvailable():boolean&lt;/div&gt;&lt;div&gt;+rent(): void&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="210" x="60" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="App-1dxSK96Sq4ipTzd3-15" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="480" as="sourcePoint" />
+            <mxPoint x="490" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
